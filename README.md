@@ -32,18 +32,17 @@
 
 `THINK` → `LEARN` → `BUILD` → `TEST` → `IMPROVE`
 
-## 🔭 CURRENTLY BUILDING
+## 🚀 CURRENT PROJECT
 
-### API Detective
-`STATUS: IN DEVELOPMENT`
+### 🔍 [API Detective](YOUR_REPOSITORY_LINK)
 
-Building an API monitoring tool from the ground up.
+`IN DEVELOPMENT`
 
-**Focus:** API availability, performance monitoring and useful insights.
+Building a lightweight API monitoring platform.
 
-**Approach:** Learn → Design → Develop → Test → Improve.
+**Focus:** API health • Response performance • Monitoring insights
 
-More updates coming as development progresses.
+[Explore the project →](https://github.com/shravaniab-208/api-detective)
 
 ## 🌌 THE MINDSET
 
