@@ -32,6 +32,18 @@
 
 `THINK` → `LEARN` → `BUILD` → `TEST` → `IMPROVE`
 
+## 🔭 CURRENTLY BUILDING
+
+### API Detective
+`STATUS: IN DEVELOPMENT`
+
+Building an API monitoring tool from the ground up.
+
+**Focus:** API availability, performance monitoring and useful insights.
+
+**Approach:** Learn → Design → Develop → Test → Improve.
+
+More updates coming as development progresses.
 
 ## 🌌 THE MINDSET
 
